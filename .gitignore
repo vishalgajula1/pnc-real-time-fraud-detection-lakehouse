@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+storage/delta_tables/_checkpoints/
+storage/delta_tables/incoming/
+storage/delta_tables/bronze_transactions/
+storage/delta_tables/silver_transactions/
+storage/delta_tables/gold_fraud_alerts/

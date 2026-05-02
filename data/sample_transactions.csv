@@ -1,0 +1,16 @@
+user_id,amount,location,timestamp,merchant
+U1001,42.18,United States,2026-05-02T09:00:05Z,PNC Grocery
+U1002,187.44,United States,2026-05-02T09:00:11Z,Blue Bottle Cafe
+U1003,1299.99,United States,2026-05-02T09:00:18Z,BestBuy Online
+U1001,58.20,United States,2026-05-02T09:00:35Z,Shell Fuel
+U1004,21.05,Canada,2026-05-02T09:00:44Z,Tim Hortons
+U1002,2440.00,United Kingdom,2026-05-02T09:00:53Z,Harrods
+U1002,32.10,United States,2026-05-02T09:01:09Z,PNC Grocery
+U1005,88.90,United States,2026-05-02T09:01:14Z,Target
+U1005,92.30,United States,2026-05-02T09:01:20Z,Walmart
+U1005,77.25,United States,2026-05-02T09:01:27Z,Walgreens
+U1005,65.00,United States,2026-05-02T09:01:34Z,CVS
+U1005,109.99,United States,2026-05-02T09:01:42Z,Apple Store
+U1006,3500.00,Singapore,2026-05-02T09:01:50Z,Marina Bay Retail
+U1006,19.99,United States,2026-05-02T09:02:05Z,Spotify
+U1007,14.75,United States,2026-05-02T09:02:18Z,Starbucks
