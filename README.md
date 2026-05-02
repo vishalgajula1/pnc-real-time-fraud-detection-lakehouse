@@ -73,6 +73,11 @@ The final `risk_score` is capped between `0` and `1`.
 
 ## Local Setup
 
+Prerequisites:
+
+- Python 3.10+
+- Java 17 or Java 21 for Spark local mode
+
 Install dependencies:
 
 ```bash
